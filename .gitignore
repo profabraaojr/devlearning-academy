@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.env*.local
+.env
+*.pem
+.DS_Store
+supabase/.temp/
+playwright-report/
+test-results/
