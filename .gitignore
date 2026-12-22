@@ -8,3 +8,6 @@ out/
 supabase/.temp/
 playwright-report/
 test-results/
+
+# cache do TypeScript e artefatos
+*.tsbuildinfo
